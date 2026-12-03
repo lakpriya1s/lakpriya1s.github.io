@@ -1,0 +1,1 @@
+import{_ as e}from"./ui-8MD8TbBJ.js";import{t}from"./BlogIndex-V4z2FEy1.js";import{t as n}from"./index-Dx8yrFYy.js";var r=e();function i(){let{page:e}=n.useParams();return(0,r.jsx)(t,{page:Number(e)})}export{i as component};

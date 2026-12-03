@@ -1,0 +1,54 @@
+# Lakpriya Senevirathna
+
+> Lakpriya Senevirathna builds AI mobile apps for iOS and Android with React Native, Swift and Kotlin. Associate Technical Lead with 8+ years of shipping apps.
+
+Lakpriya Senevirathna is an Associate Technical Lead at Rhino Partners (Singapore), living in Saga, Japan, from Sri Lanka. Contact: hello@lakpriya.com.
+
+## Pages
+
+- [Projects](https://lakpriya.com/apps): apps and open-source tools
+- [Blog](https://lakpriya.com/blog): articles and case studies
+- [Research](https://lakpriya.com/research): papers
+- [Resume](https://lakpriya.com/resume): experience and education
+- [Contact](https://lakpriya.com/contact)
+
+## Projects
+
+- [LookTap](https://lakpriya.com/looktap/): A command-line tool that lets AI coding agents see and use the iPhone and Android app they're building: it reads the screen as a few lines of text, taps by label, types, swipes and reads logs and crashes, with no server and zero dependencies.
+- [KinTerm](https://lakpriya.com/kinterm/): A native macOS terminal for AI coding agents, built on Ghostty: every tab is a face that shows whether its Claude Code session is working, done, waiting on you or hit an error, with notifications, a dock-icon status light and an open OSC 7501 protocol so any agent can report its state.
+- [BurnArc](https://lakpriya.com/burnarc/): Shows your Claude Code 5-hour and weekly limits live in the Mac menu bar, with run-out projections, pace markers and alerts.
+- [WheresNow](https://wheresnow.net/): Live location for families and teams: private circles, geofenced places, SOS alerts and 60-day history.
+- [HushReply](https://lakpriya.com/hushreply/): A free, self-hosted comment-to-DM bot for Instagram and Facebook that runs on Cloudflare Workers’ free plan.
+- [Agent Rack](https://lakpriya.com/apps#agent-rack): An MCP server that runs CLI coding agents (Claude Code, Codex, opencode, Antigravity) as sub-agents, with background sessions, a terminal dashboard and structured code review.
+- [ccbar](https://lakpriya.com/apps#ccbar): A status line for Claude Code that shows the model, context use and 5-hour and 7-day limits as colour-coded bars.
+- [devrig](https://lakpriya.com/apps#devrig): A multi-repo AI dev workspace template with Claude Code skills, semantic code search and issue-tracker MCP, set up with npx create-devrig.
+- [Sparkle AI Chat](https://lakpriya.com/apps#react-native-sparkle-ai-chat): A drop-in, brandable AI chat screen for React Native apps, powered by the OpenAI API.
+- [VisChef AI](https://lakpriya.com/apps#vischef): Snap your fridge or pantry and get recipes from what you already have, with dietary filters, nutrition info and a shopping list.
+- [MemeFrog](https://lakpriya.com/apps#memefrog): Type a prompt, or tap “I’m Feeling Lucky”, and get a shareable meme in seconds.
+- [Tasklio AI](https://lakpriya.com/apps#tasklio-ai): Add tasks by voice and let AI help you prioritise work, study and errands.
+- [FraudShield](https://lakpriya.com/apps#fraudshield): Flags fraudulent SMS and email with a fine-tuned LLM that runs entirely on the phone, so messages never leave the device.
+- [FraudShield research code](https://lakpriya.com/apps#fraudshield-research): Training, fine-tuning and app code behind the RANLP 2025 paper on on-device fraud detection with lightweight LLMs.
+- [Sparkle AI](https://lakpriya.com/apps#sparkle-ai): A chat assistant where you choose the model, with custom instructions and saved chats.
+- [ApeGamen](https://lakpriya.com/apps#apegamen): Connects Sri Lankan households directly with verified local farmers for fresh produce.
+
+## Blog
+
+- [BurnArc: know when Claude Code runs out, before it does](https://lakpriya.com/blog/burnarc-claude-code-limits-mac-iphone-watch): Your Claude Code 5-hour and weekly limits live in the Mac menu bar, with run-out projections, pace markers and alerts. No account and no server.
+- [KinTerm: a terminal where every tab shows what its AI agent is doing](https://lakpriya.com/blog/kinterm-terminal-for-ai-coding-agents): Run five Claude Code sessions and you lose track of which one needs you. KinTerm turns each tab into a face that is working, done, waiting on you or broken.
+- [LookTap: I benchmarked 9 tools that let AI agents use a phone](https://lakpriya.com/blog/looktap-benchmark-ai-agents-mobile-apps): LookTap against Maestro MCP, Appium MCP, mobile-mcp and ios-simulator-mcp: 12 steps, 10 runs each on iPhone and Android, measured in agent time, calls and bytes.
+- [A business payments app, from an empty repo to store builds in weeks](https://lakpriya.com/blog/business-payments-app): I built a multi-currency business payments app in React Native, with hardware-backed biometric sessions and an approvals flow.
+- [Data explorers and profiles for a private-markets research platform](https://lakpriya.com/blog/private-markets-data-platform): For a subscription B2B platform, I scaffolded the Next.js app and built its data explorers, profile pages, entitlements and AWS delivery.
+- [HushReply: a free ManyChat alternative for comment-to-DM](https://lakpriya.com/blog/hushreply-free-comment-to-dm): Comment-to-DM for Instagram and Facebook as a free, self-hosted Cloudflare Worker with no contact limits, compared with ManyChat Free, Beacons and Meta's own tool.
+- [Virtual cards straight into Apple Pay and Google Pay](https://lakpriya.com/blog/card-issuing-and-digital-wallets): For an Australian embedded-finance platform, I integrated push provisioning into Apple Pay and Google Pay, Apple Wallet’s own “add card” extensions and a native secure card view, so users can pay with a new card seconds after receiving it.
+- [Family location sharing, installed on more than 200,000 Android phones](https://lakpriya.com/blog/wheresnow-family-location): Real-time location sharing for families and teams, with circles, geofenced places, SOS and 60-day history, grown to 200K+ installs.
+- [Agent Rack: one MCP interface for all your AI coding agents](https://lakpriya.com/blog/agent-rack-one-mcp-interface-for-ai-coding-agents): Delegate tasks from Claude Code to Codex, opencode or Antigravity without copying context between tools.
+- [ccbar: see your Claude Code limits without leaving the prompt](https://lakpriya.com/blog/ccbar-claude-code-usage-status-line): A status line that shows context use and your 5-hour and 7-day limits as bars that turn from green to red.
+- [Running a fraud-detection LLM entirely on the phone](https://lakpriya.com/blog/fraud-detection-llm-on-device): How fine-tuned, quantised LLMs under 1B parameters reached 99.5% accuracy on mobile, offline. My RANLP 2025 paper in plain English.
+- [Four consumer AI apps, each live on iOS and Android](https://lakpriya.com/blog/ai-consumer-apps): Sparkle AI, MemeFrog, Tasklio AI and VisChef: chat, image, voice and vision features built with React Native and shipped to both stores.
+- [Add an AI chat assistant to your React Native app](https://lakpriya.com/blog/add-ai-chat-to-a-react-native-app): Sparkle AI Chat is an open-source, brandable chat screen for React Native that skips most of the OpenAI documentation.
+- [Sparkle AI: a ChatGPT-style assistant for iOS and Android](https://lakpriya.com/blog/sparkle-ai-chatgpt-mobile-app): An AI chat app built with React Native on the OpenAI API, with model choice, custom instructions and saved chats.
+
+## Elsewhere
+
+- [GitHub](https://github.com/lakpriya1s)
+- [LinkedIn](https://www.linkedin.com/in/lakpriyasenevirathna)
